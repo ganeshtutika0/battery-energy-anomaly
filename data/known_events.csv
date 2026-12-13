@@ -1,0 +1,7 @@
+event_id,area,start,end,description
+1,Coating_Drying,2026-09-16 10:00,2026-09-16 18:00,"Drying oven control fault, +40% energy"
+2,Dry_Room,2026-09-23 02:00,2026-09-23 07:00,"Dry room door or air handling fault, +30% energy"
+3,Calendering,2026-09-29 22:00,2026-09-30 04:00,"Machine runs empty, no output but production-level energy"
+4,Mixing,2026-10-06 00:00,2026-10-09 00:00,"Compressed air leak, +18% energy"
+5,Cell_Assembly,2026-10-08 14:00,2026-10-08 15:00,"Short energy peak, +60% energy"
+6,Coating_Drying,2026-10-13 01:00,2026-10-13 05:00,"Drying oven left on high setting at night, +25% energy"
